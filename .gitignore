@@ -1,0 +1,43 @@
+# Target directory (compiled classes and packaging)
+target/
+
+# IntelliJ IDEA files
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/dictionary.xml
+.idea/shelf/
+.idea/datasources/
+.idea/dataSources.ids
+.idea/dataSources.xml
+.idea/dataSources.local.xml
+.idea/sqlDataSources.xml
+*.iws
+*.iml
+out/
+
+# Eclipse files
+.classpath
+.project
+.settings/
+.metadata/
+bin/
+tmp/
+
+# NetBeans files
+nbproject/private/
+build/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+
+# Log files
+*.log
+
+# Operating System files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Package managers
+.mvn/wrapper/maven-wrapper.jar

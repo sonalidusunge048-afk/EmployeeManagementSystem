@@ -1,0 +1,9 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="EmployeeManagementSystemApplication (Spring Boot)" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+    <module name="EmployeeManagementSystem" />
+    <option name="SPRING_BOOT_MAIN_CLASS" value="com.ems.EmployeeManagementSystemApplication" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>

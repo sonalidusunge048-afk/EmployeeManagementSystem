@@ -1,0 +1,71 @@
+### 1. Register a New User
+POST http://localhost:8080/api/auth/register
+Content-Type: application/json
+
+{
+  "name": "Sonali",
+  "username": "sonali",
+  "email": "sonali@example.com",
+  "password": "Password123"
+}
+
+###
+
+### 2. Login User (Copy the accessToken from the response)
+POST http://localhost:8080/api/auth/login
+Content-Type: application/json
+
+{
+  "usernameOrEmail": "sonali",
+  "password": "Password123"
+}
+
+###
+
+### 3. Add an Employee (Replace <TOKEN> with your copied accessToken)
+POST http://localhost:8080/employees
+Content-Type: application/json
+Authorization: Bearer <TOKEN>
+
+{
+  "name": "John Doe",
+  "email": "john.doe@example.com",
+  "department": "Engineering",
+  "position": "Senior Developer",
+  "salary": 85000.0,
+  "dateOfJoining": "2023-01-15"
+}
+
+###
+
+### 4. Get All Employees (Replace <TOKEN> with your copied accessToken)
+GET http://localhost:8080/employees?page=0&size=5&sort=name,asc
+Authorization: Bearer <TOKEN>
+
+###
+
+### 5. Get Employee By ID (Replace <TOKEN> with your copied accessToken)
+GET http://localhost:8080/employees/1
+Authorization: Bearer <TOKEN>
+
+###
+
+### 6. Update Employee (Replace <TOKEN> with your copied accessToken)
+PUT http://localhost:8080/employees/1
+Content-Type: application/json
+Authorization: Bearer <TOKEN>
+
+{
+  "name": "John Smith",
+  "email": "john.doe@example.com",
+  "department": "Engineering",
+  "position": "Lead Developer",
+  "salary": 95000.0,
+  "dateOfJoining": "2023-01-15"
+}
+
+###
+
+### 7. Delete Employee (Replace <TOKEN> with your copied accessToken)
+DELETE http://localhost:8080/employees/1
+Authorization: Bearer <TOKEN>
